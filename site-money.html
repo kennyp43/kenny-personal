@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kenny Money</title><style><style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0f1115;color:#f3f4f6}
+.wrap{max-width:920px;margin:0 auto;padding:20px 14px 48px}
+a{color:#93c5fd}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.nav a{background:#1a1d24;border:1px solid #333845;color:#f3f4f6;padding:8px 14px;border-radius:999px;text-decoration:none;font-size:13px}
+.nav a.on{font-weight:700;border-width:2px}
+.hero{border-radius:16px;padding:22px;margin-bottom:16px}
+.hero h1{margin:0;font-size:26px}.hero p{margin:6px 0 0;opacity:.92;font-size:14px}
+h2{font-size:17px;margin:24px 0 10px}
+.card{background:#1a1d24;border:1px solid #262a33;border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:15px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid #262a33;font-size:14px}
+.row:first-of-type{border-top:none}
+.row .v{color:#d1d5db;text-align:right;font-weight:600}
+.note{font-size:12px;color:#9ca3af}
+.bar{background:#262a33;border-radius:999px;height:14px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%}
+table.cal{width:100%;border-collapse:collapse;background:#1a1d24;border-radius:12px;overflow:hidden}
+table.cal th,table.cal td{border:1px solid #262a33;padding:7px;vertical-align:top;font-size:11px;width:14.28%}
+table.cal th{color:#9ca3af;text-align:left;font-size:12px}
+table.cal td{height:74px}table.cal td.out{opacity:.35}
+table.cal .d{font-weight:700;font-size:12px;margin-bottom:3px}
+.pay{color:#fca5a5}.in{color:#86efac}
+.tl{border-left:3px solid #333845;margin:6px 0 6px 6px;padding-left:18px}
+.tl .ev2{position:relative;padding:8px 0}
+.tl .ev2:before{content:"";position:absolute;left:-24px;top:14px;width:9px;height:9px;border-radius:50%;background:#6b7280}
+.tl .ev2.done:before{background:#4ade80}.tl .ev2.next:before{background:#fbbf24}
+.tl .dt{font-size:12px;color:#9ca3af;font-weight:700}
+.tl .tt{font-size:14px}
+label.chk{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid #262a33;font-size:14px;cursor:pointer}
+label.chk:first-of-type{border-top:none}
+label.chk input{width:18px;height:18px;margin-top:1px;accent-color:#EE3B7D}
+.ed{border-bottom:1px dashed #4b5563;min-width:30px;display:inline-block}
+.ed:focus{outline:1px solid #60a5fa}
+td.edcell{border-bottom:1px dashed #374151}
+button.rst{background:#262a33;color:#f3f4f6;border:1px solid #333845;border-radius:8px;padding:6px 12px;font-size:12px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat{background:#1a1d24;border:1px solid #262a33;border-radius:12px;padding:12px}
+.stat b{font-size:20px;display:block}.stat span{color:#9ca3af;font-size:12px}
+</style></style></head><body><div class="wrap"><div class="nav"><a href="index.html">Home</a><a href="calendar.html">Calendar</a><a href="school.html">School</a><a href="launch.html">Launch</a><a href="health.html">Health</a><a href="money.html" class="on">Money</a><a href="https://kennyp43.github.io/ox-strong-reports/" style="border:2px solid #EE3B7D;color:#EE3B7D;font-weight:700">Reports</a></div>
+<div class="hero" style="background:linear-gradient(135deg,#1e40af,#020617)"><h1>Money</h1><p>Every account, what is due, what is coming in.</p></div>
+<h2>Accounts</h2><div class="card"><h3>Cash</h3><div class="row"><span>American Eagle checking</span><span class="v">$180.56</span></div><div class="row"><span>American Eagle savings</span><span class="v">$205.59</span></div><div class="row"><span>Chase business checking</span><span class="v"><span class="ed" data-ed="chase" contenteditable="true">$4,750</span></span></div><div class="row"><span>Cash total</span><span class="v">$5,136.15</span></div></div><div class="card"><h3>Investments, Fidelity</h3><div class="row"><span>LLC brokerage</span><span class="v">$15,533.42</span></div><div class="row"><span>Individual brokerage 1</span><span class="v">$50.20</span></div><div class="row"><span>Individual brokerage 2</span><span class="v">$104.34</span></div><div class="row"><span>Roth IRA</span><span class="v">$102.91</span></div><div class="row"><span>Investments total</span><span class="v">$15,790.87</span></div></div><div class="card"><h3>Owed</h3><div class="row"><span>Capital One Quicksilver</span><span class="v">$482.85, $25 minimum, due Jan 14</span></div><div class="row"><span>Student loans</span><span class="v">not in the linked accounts</span></div></div><div class="note">Bank balances are the last figures reported, pulled Dec 27. The Chase number is the one you gave me Dec 27, tap it to update it yourself.</div>
+<h2>January 2027, payment calendar</h2><table class="cal"><tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr><tr><td class="out"><div class="d">27</div></td><td class="out"><div class="d">28</div></td><td class="out"><div class="d">29</div></td><td class="out"><div class="d">30</div></td><td class="out"><div class="d">31</div></td><td><div class="d">1</div><div class="in">Payday $1,400</div></td><td><div class="d">2</div><div class="pay">Rent, about $995</div><div class="pay">LA Fitness $42.59</div></td></tr><tr><td><div class="d">3</div><div class="pay">Oura $6.37</div></td><td><div class="d">4</div></td><td><div class="d">5</div></td><td><div class="d">6</div></td><td><div class="d">7</div></td><td><div class="d">8</div><div class="pay">PlayStation $10.62</div></td><td><div class="d">9</div></td></tr><tr><td><div class="d">10</div></td><td><div class="d">11</div></td><td><div class="d">12</div></td><td><div class="d">13</div></td><td><div class="d">14</div><div class="pay">Quicksilver due, $25 min</div></td><td><div class="d">15</div><div class="in">Payday $2,600</div><div class="pay">Bahamas trip $1,000</div></td><td><div class="d">16</div></td></tr><tr><td><div class="d">17</div><div class="pay">Simple Bills, about $71</div></td><td><div class="d">18</div><div class="pay">Meta Pay $17.02</div></td><td><div class="d">19</div><div class="pay">Huel $57.49</div></td><td><div class="d">20</div></td><td><div class="d">21</div><div class="pay">Rocket Money, about $6</div></td><td><div class="d">22</div><div class="in">Payday $600</div><div class="pay">Apple $10.62</div></td><td><div class="d">23</div></td></tr><tr><td><div class="d">24</div></td><td><div class="d">25</div></td><td><div class="d">26</div></td><td><div class="d">27</div><div class="pay">DashPass $9.99</div></td><td><div class="d">28</div></td><td><div class="d">29</div><div class="in">Payday $1,400</div></td><td><div class="d">30</div></td></tr><tr><td><div class="d">31</div></td><td class="out"><div class="d">1</div></td><td class="out"><div class="d">2</div></td><td class="out"><div class="d">3</div></td><td class="out"><div class="d">4</div></td><td class="out"><div class="d">5</div></td><td class="out"><div class="d">6</div></td></tr></table>
+<div class="note" style="margin-top:8px">Green is money in, red is money out. Paydays you gave me: Jan 1 $1,400, Jan 15 $2,600, Jan 22 $600, Jan 29 $1,400, total in $6,000. Bahamas trip $1,000 goes out Jan 15. The subscription and bill dates are expected from your past charges and can move a day or two.</div>
+<h2>Rules and big dates</h2><div class="card"><h3>In force</h3><div class="row"><span>Credit freeze</span><span class="v">until the loan closes: no new cards, no inquiries, no financing</span></div><div class="row"><span>Loan closing</span><span class="v">mid Feb 2027</span></div><div class="row"><span>LLC annual report</span><span class="v">due by May 1, $400 late fee after</span></div></div><p><button class="rst" onclick="resetEdits()">Reset my edits on this page</button></p></div><script>
+document.querySelectorAll('[data-ed]').forEach(function(el){
+  var k='kp_'+location.pathname+'_'+el.getAttribute('data-ed');
+  var saved=localStorage.getItem(k); if(saved!==null) el.innerHTML=saved;
+  el.addEventListener('blur',function(){localStorage.setItem(k,el.innerHTML)});
+});
+function resetEdits(){Object.keys(localStorage).filter(function(k){return k.indexOf('kp_'+location.pathname)===0}).forEach(function(k){localStorage.removeItem(k)});location.reload()}
+</script></body></html>
