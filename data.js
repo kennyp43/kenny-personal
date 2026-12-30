@@ -1,6 +1,6 @@
 /* Everything on the dashboard comes from this file. The daily refresh rewrites it. */
-window.DATA={"updated":"2026-12-29T19:36","balancesAsOf":"2026-12-29","balancesNote":"Chase and brokerages from Dec 27.","accounts":[["American Eagle checking","Cash",148],["American Eagle savings","Cash",201],["Chase business checking","Cash",4750],["LLC brokerage","Invested",15533.42],["Individual brokerage 1","Invested",50.2],["Individual brokerage 2","Invested",104.34],["Roth IRA","Invested",102.91]],"owed":[["Capital One Quicksilver",483]],"loans":{"asOf":"2026-10-29","rows":[["College Ave 1",20050.36],["CHESLA",12398.84],["College Ave 2",10063.36]]},"netWorth":[["2026-12-27",20444.17],
-["2026-12-29",20406.87]],"paydays":[["2027-01-01","Payday",1400],
+window.DATA={"updated":"2026-12-29T23:28","balancesAsOf":"2026-12-29","accounts":[["American Eagle checking","Cash",148],["American Eagle savings","Cash",201],["Chase business checking","Cash",4750],["Fidelity, all accounts","Invested",15701]],"owed":[["Capital One Quicksilver",483]],"loans":{"asOf":"2026-10-29","rows":[["College Ave 1",20050.36],["CHESLA",12398.84],["College Ave 2",10063.36]]},"netWorth":[["2026-12-27",20444.17],
+["2026-12-29",20317]],"paydays":[["2027-01-01","Payday",1400],
 ["2027-01-15","Payday",2600],
 ["2027-01-22","Payday",600],
 ["2027-01-29","Payday",1400]],"oneOff":[["2027-01-15","Bahamas trip",-1000],
